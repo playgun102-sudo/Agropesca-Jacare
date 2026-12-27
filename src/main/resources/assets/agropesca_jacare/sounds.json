@@ -1,0 +1,11 @@
+{
+  "banjo_riff": {
+    "subtitle": "subtitles.agropesca_jacare.banjo_riff",
+    "sounds": [
+      {
+        "name": "agropesca_jacare:banjo_riff",
+        "stream": true
+      }
+    ]
+  }
+}

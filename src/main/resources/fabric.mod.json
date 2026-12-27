@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "agropesca_jacare",
+  "version": "${version}",
+  "name": "Agropesca Jacaré",
+  "description": "Um jacaré que pode virar o Agropesca Jacaré depois de receber Pinga.",
+  "authors": [
+    "Agropesca Jacaré Team"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "br.com.agropescajacare.AgropescaJacare"
+    ],
+    "client": [
+      "br.com.agropescajacare.client.AgropescaJacareClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
