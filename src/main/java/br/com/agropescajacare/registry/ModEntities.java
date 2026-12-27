@@ -52,7 +52,8 @@ public final class ModEntities {
     public static final EntityType<AguaProjectile> AGUA_PROJECTILE = Registry.register(
             BuiltInRegistries.ENTITY_TYPE,
             AGUA_PROJECTILE_ID,
-            FabricEntityType.<AguaProjectile>Builder.create(AguaProjectile::new, MobCategory.MISC)
+            FabricEntityType.Builder.<AguaProjectile>create(AguaProjectile::new, MobCategory.MISC)
+
                     .sized(0.25F, 0.25F)
                     .build(AGUA_PROJECTILE_KEY)
     );
